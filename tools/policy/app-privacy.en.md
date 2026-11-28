@@ -36,10 +36,10 @@ We do not use it for any other purpose.
 **3. Where the information goes**
 
 (1) When you are online
-What you say, what you type, the sound in Listen-in mode, the text recognised on your screen, and the sound of a video are sent first to our server (running in Fly.io's Tokyo data centre), and then passed to OpenAI, which turns speech into text and translates it. The result is sent back to your phone.
+What you say, what you type, the sound in Listen-in mode, the content recognised on your screen or in your photo that needs translating, and the sound of a video are sent first to our server (running in Fly.io's Tokyo data centre), and then passed to OpenAI, which turns speech into text and translates it. The result is sent back to your phone.
 
-(2) Screen translation
-When you stop screen translation, none of the screen data is kept anywhere other than your phone.
+(2) Screen translation and photo translation
+When you stop screen translation, and after photo translation has finished translating, none of the screen or photo data is kept anywhere other than your phone.
 
 (3) Video translation
 The sound of the video is sent for translation; the new dubbed voice is made on your phone. The finished video is kept inside the App, and is saved to your photo library only if you choose "Save to Photos".

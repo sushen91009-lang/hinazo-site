@@ -729,7 +729,7 @@ ${faq.map((item) => `        <h3 class="faq-q">${L(item.q)}</h3>\n        <p>${L
 // The app's privacy policy (Rc 2026-11-27: the Chinese text is final and word for word; the Japanese
 // and English are translations of it). The three texts live in tools/policy/app-privacy.{zh,ja,en}.md.
 // The date it was made is the day it went online: change POLICY_DATE when the date changes.
-const POLICY_DATE = { ja: "2026年11月27日", zh: "2026年11月27日", en: "November 27, 2026" };
+const POLICY_DATE = { ja: "2026年11月29日", zh: "2026年11月29日", en: "November 29, 2026" };
 const POLICY_TEXT = Object.fromEntries(
   ORDER.map((code) => [code, readFileSync(new URL(`./policy/app-privacy.${code}.md`, import.meta.url), "utf8")]),
 );
